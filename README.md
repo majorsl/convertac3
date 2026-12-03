@@ -12,14 +12,14 @@ The original file will be removed after the new file is successfully processed o
 
 # convertac3
 
-This script will locate all mkv files in a directory, recursively looking in sub-directories as well. Call the script with a trailing directory path and it will process the items in that location.
-
-# convertac3single
-
-This script will convert a single file. Call the script with a trailing directory path and it will process the items in that location. This one is useful to call with a tool like Tdarr for use in a flow. Your Tdarr OS will still require the below dependencies.  If Tdarr ever includes the below items available to flows, I'd probably do a proper plug-in for it.
+This script will convert a single file. Call the script with a trailing file path and it will process the items in that location. This is useful to call with a tool like Tdarr for use in a flow. Your Tdarr OS will still require the below dependencies.  If Tdarr ever includes the below items available to flows, I'd probably do a proper plug-in for it.
 
 *Requirements*
 
 1. ffmpeg
 2. mkvpropedit
 3. ffprobe
+
+*AI Disclosure*
+
+Much of the script is written by me, however, some of the more complex items such as language formatting, detection, and parsing I needed some help with how to accomplish. AI was used to help write some of these functions with me doing code review and testing. AI did not have direct access to modify this script, I used browser chat with needed copy/pasted sections for assistance. AI also assisted with the version change summaries.
